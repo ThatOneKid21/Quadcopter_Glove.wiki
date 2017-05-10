@@ -1,1 +1,5 @@
-building the theng
+The first step in intgrating an arduino was to create attach it physically to the control board. To do this, I desoldered the joystick and pins, attached two 4.7kΩ resistors to divide the voltage in half and soldered wires to the driving inputs. The throttle needed a high pass filter to be stable enought for flight, so I used a 33kΩ resistor and 310µF worth of capacitors (4 in total) to make sure the voltage stayed constant on the throttle pin. 
+
+![](https://github.com/ThatOneKid21/Quadcopter_Glove/blob/master/IMG_5163.jpg)
+
+Once all this had been done, I wrote a simple state machine with two interrupts, and methods to pilot, stablize, and make the copter fly in a pattern. What took the most time was calibrating and organizing the inputs to control the copter. I created many offset values to deal with the ever-changing state of the copter.
