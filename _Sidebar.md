@@ -1,5 +1,5 @@
 ### [Home](https://github.com/ThatOneKid21/Quadcopter_Glove/wiki)
-### [The Build](https://github.com/ThatOneKid21/The_Build/wiki/Getting-Started)
+### [The Build](https://github.com/ThatOneKid21/Quadcopter_Glove/wiki/The-Build)
 ### [Demo](https://github.com/ThatOneKid21/Quadcopter_Glove/wiki/Demo)
 ### [Troubleshooting](https://github.com/ThatOneKid21/Quadcopter_Glove/wiki/Troubleshooting)
 ### [Reflection](https://github.com/ThatOneKid21/Quadcopter_Glove/wiki/Reflection)
