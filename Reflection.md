@@ -1,1 +1,11 @@
-*mirror*
+![](https://github.com/ThatOneKid21/Quadcopter_Glove/blob/master/IMG_5166.jpg)
+
+Getting these two guys to work together was way harder than I thought it would be. The chips were a breeze to integrate with because of example sketches and good documentation, but the copter has very little documentation. I spent hours with a multimeter writing down voltages at different points to figure out how the microprocessor on the controller worked and then ultimately how the board worked as a unit. 
+
+The biggest challenge was dealing with PWM when the controller NEEDED a constant DC voltage to function. The voltage dividers I implemented ended up cutting the output power of the controller in half (Ohm's law) and the high pass filter did the same, resulting in less current flowing through the controller and a copter that couldn't do more than hover just above the ground. 
+
+I am very happy with the state machine I made and the interrupts I used. This was the best application for interrupts that I have encountered and I tried to use them where I could. The state machine, while simple at heart, was very fun to make and the interrupts had a lot to do with that. The states are easily trackable through the pin 13 led.
+
+This was the project that I learned the most in doing this semester. Doing bluetooth was neat, but it was just about learning protocols. In this project I got to create my own protocols and I got to design a system. In a way it was a sort of Franken-Build project. All of the parts I used came from other things I had taken appart: the buttons were desoldered from the other controller, the resistors were removed from an old TV, and I had to desolder and solder a bunch of things to the controller board, scorched a couple of pins but managed to get it to work in the end. 
+
+I am very happy with the way this project turned out. In the future I will create bandpass filters for the right-left, forward-back control joints to maintain 3V, 1.5V, or 0V. The flex sensors are one of the best features of the glove, giving a positive tactile feel of control over the throttle of the copter.
